@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans/wdth.css">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <script>
 /* Tracking hook. Fill the IDs below, nothing loads without cookie consent for "Estatísticas".
    ga4: Google Analytics 4 measurement ID (G-XXXXXXXXXX). metaPixel: Meta Pixel ID (numbers). */
@@ -111,7 +111,6 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
       <figure class="g g1" data-d="0.35"><img src="assets/premium-home.webp" alt="Perfil premium" loading="lazy"><figcaption>Perfil premium</figcaption></figure>
       <figure class="g g2" data-d="0.8"><img src="assets/padrao-home.webp" alt="Perfil padrão" loading="lazy"><figcaption>Perfil padrão</figcaption></figure>
       <figure class="g g3" data-d="0.55"><img src="assets/login_roku.jpg" alt="Tela de acesso" loading="lazy"><figcaption>Primeiro contato</figcaption></figure>
-      <figure class="g g4" data-d="1.1"><img src="assets/card-macbook-noma-play.png" alt="Noma Play no Mac" loading="lazy"><figcaption>Também no Mac</figcaption></figure>
     </div>
   </div>
 </section>
@@ -127,7 +126,6 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
       <figure class="wc-i"><img src="assets/padrao-home.webp" alt="Perfil padrão" loading="lazy"><figcaption><b>Perfil padrão</b><small>Simples e fácil</small></figcaption></figure>
       <figure class="wc-i"><img src="assets/premium-home.webp" alt="Perfil premium" loading="lazy"><figcaption><b>Perfil premium</b><small>Muito mais estiloso e moderno</small></figcaption></figure>
       <figure class="wc-i"><img src="assets/login_roku.jpg" alt="Tela de acesso" loading="lazy"><figcaption><b>Acesso por código</b><small>Código na TV ou QR Code</small></figcaption></figure>
-      <figure class="wc-i"><img src="assets/card-macbook-noma-play.png" alt="Noma Play para Mac" loading="lazy"><figcaption><b>Também no Mac</b><small>Instalador para Mac</small></figcaption></figure>
     </div>
     <div class="wc-ctl"><button id="wcPrev" aria-label="Anterior">←</button><div class="wc-dots" id="wcDots"></div><button id="wcNext" aria-label="Próximo">→</button></div>
   </div>
@@ -166,14 +164,7 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
 <section class="light plat" id="plataformas">
   <div class="wrap">
     <div class="head2"><div><span class="tag"><s></s>Plataformas</span><h2 class="split big" data-split>Em diferentes telas e <span class="acc">plataformas.</span></h2></div><p data-fade>A disponibilidade do aplicativo pode variar conforme o modelo da TV.</p></div>
-    <div class="pgrid">
-      <div class="p"><h3>Samsung</h3><p>Abra a Samsung Apps na TV e procure por NomaPlay.</p></div>
-      <div class="p"><h3>LG</h3><p>Abra a LG Content Store na TV e procure por NomaPlay.</p></div>
-      <div class="p"><h3>Android TV e Google TV</h3><p>Abra a Google Play Store no aparelho e procure por NomaPlay.</p><a href="https://play.google.com/store/apps/details?id=com.nomaplay" target="_blank" rel="noopener" data-track="play_store">Ver na Google Play ↗</a></div>
-      <div class="p"><h3>Fire TV</h3><p>Abra a Amazon Appstore no aparelho e procure por NomaPlay.</p></div>
-      <div class="p"><h3>Roku</h3><p>Abra a Loja de canais no aparelho e procure por NomaPlay.</p></div>
-      <div class="p macp"><img src="assets/card-macbook-noma-play.png" alt="Noma Play para MacBook" loading="lazy"><h3>Mac e Windows</h3><p>Instalador para macOS. No Windows, instalação assistida pelo suporte.</p></div>
-    </div>
+    <div class="plgrid"><div class="plt"><div class="plt-logo"><img src="assets/lg.svg" alt="LG" loading="lazy"></div><h3>LG</h3><p>Abra a LG Content Store na TV e procure por NomaPlay.</p></div><div class="plt"><div class="plt-logo"><img src="assets/google.svg" alt="Android TV e Google TV" loading="lazy"></div><h3>Android TV e Google TV</h3><p>Abra a Google Play Store no aparelho e procure por NomaPlay.</p><a href="https://play.google.com/store/apps/details?id=com.nomaplay" target="_blank" rel="noopener" data-track="play_store">Ver na Google Play ↗</a></div><div class="plt"><div class="plt-logo"><img src="assets/amazon.svg" alt="Fire TV" loading="lazy"></div><h3>Fire TV</h3><p>Abra a Amazon Appstore no aparelho e procure por NomaPlay.</p></div><div class="plt"><div class="plt-logo"><img src="assets/roku.svg" alt="Roku" loading="lazy"></div><h3>Roku</h3><p>Abra a Loja de canais no aparelho e procure por NomaPlay.</p></div><div class="plt"><div class="plt-logo"><img src="assets/microsoft.svg" alt="Windows" loading="lazy"></div><h3>Windows</h3><p>Instalação assistida pela equipe de suporte.</p></div></div>
   </div>
 </section>
 
@@ -211,14 +202,14 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
     <details><summary>O aplicativo inclui canais?</summary><p>Não. A assinatura do aplicativo não inclui canais ou listas. Use sua própria lista ou a lista do seu provedor.</p></details>
     <details><summary>Quanto custa?</summary><p>R$ 24,90 ao ano. Aparelhos elegíveis têm direito a 7 dias grátis, que começam quando você salva a primeira lista válida.</p></details>
     <details><summary>Como vinculo minha TV?</summary><p>Abra o Noma Play na TV e anote o código da tela. Para configurar pelo celular, leia o QR Code de login. Também dá para digitar provedor, usuário e senha direto no aparelho.</p></details>
-    <details><summary>Onde baixo o aplicativo?</summary><p>Procure por NomaPlay na loja da sua TV: Samsung Apps, LG Content Store, Google Play, Amazon Appstore ou Loja de canais da Roku. Há também instalador para Mac.</p></details>
+    <details><summary>Onde baixo o aplicativo?</summary><p>Procure por NomaPlay na loja da sua TV: LG Content Store, Google Play, Amazon Appstore ou Loja de canais da Roku. No Windows, a instalação é assistida pela equipe de suporte.</p></details>
     <details><summary>Crianças podem usar?</summary><p>O uso por crianças e adolescentes deve ter autorização e acompanhamento de um responsável legal. O app conta com controle parental.</p></details>
   </div>
 </section>
 
 <!-- FINAL -->
 <section class="dark final">
-  <div class="tgrid" aria-hidden="true"><div class="tcol"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"></div><div class="tcol"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"></div><div class="tcol"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"></div><div class="tcol"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"></div></div>
+  <div class="tgrid" aria-hidden="true"><div class="tcol"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"></div><div class="tcol"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"></div><div class="tcol"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"></div><div class="tcol"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"></div></div>
   <div class="fshade"></div>
   <div class="wrap center">
     <img src="assets/nomaapp-logo.png" alt="Noma App" class="flogo">
@@ -268,8 +259,8 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="app.js?v=7"></script>
-<script src="fx.js?v=7"></script>
-<script src="chat.js?v=7"></script>
+<script src="app.js?v=8"></script>
+<script src="fx.js?v=8"></script>
+<script src="chat.js?v=8"></script>
 </body>
 </html>
