@@ -46,3 +46,23 @@ if(window.THREE){const T=THREE;
   let on=true,sy=0;new IntersectionObserver(e=>on=e[0].isIntersecting).observe(hc);addEventListener('scroll',()=>sy=scrollY,{passive:true});
   r.setAnimationLoop(t=>{if(!on)return;t*=.001;items.forEach(({m,i})=>{const u=i/N,a=u*Math.PI*2*1.6+t*.55+sy*.003,y=(u-.5)*17+Math.sin(t*.5+i)*.2;m.position.set(Math.cos(a)*4.4,y,Math.sin(a)*4.4);m.rotation.set(0,-a+Math.PI/2,Math.sin(a+t)*.12);m.material.opacity=Math.sin(a)>-.3?1:.55});g.rotation.y=sy*.0012;r.render(sc,cam)})})}
 })();
+(function(){
+const top=document.getElementById('top-bar');
+if(top){const f=()=>top.classList.toggle('scrolled',scrollY>30);addEventListener('scroll',f,{passive:true});f()}
+/* warp carousel */
+const tr=document.getElementById('wcTrack');
+if(tr){const it=[...tr.children],n=it.length,dots=document.getElementById('wcDots');let cur=0,timer;
+ it.forEach((_,i)=>{const d=document.createElement('i');d.onclick=()=>{go(i);restart()};dots.appendChild(d)});
+ function lay(){const mob=innerWidth<700,step=mob?.55:.62;it.forEach((el,i)=>{let o=i-cur;if(o>n/2)o-=n;if(o<-n/2)o+=n;const a=Math.abs(o);
+  el.style.transform=`translateX(calc(-50% + ${o*step*100}%)) translateZ(${-a*140}px) rotateY(${-o*32}deg) scale(${1-a*.14})`;
+  el.style.opacity=a>1.6?0:1-a*.28;el.style.zIndex=10-Math.round(a);el.style.filter=a?`blur(${a*1.2}px) brightness(${1-a*.2})`:'none'});
+  [...dots.children].forEach((d,i)=>d.classList.toggle('on',i===cur))}
+ function go(i){cur=(i+n)%n;lay()}
+ document.getElementById('wcPrev').onclick=()=>{go(cur-1);restart()};document.getElementById('wcNext').onclick=()=>{go(cur+1);restart()};
+ function restart(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>go(cur+1),3800)}
+ let sx=null;tr.addEventListener('pointerdown',e=>sx=e.clientX);addEventListener('pointerup',e=>{if(sx===null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>40){go(cur+(d<0?1:-1));restart()}});
+ addEventListener('resize',lay);lay();restart()}
+/* tilted grid: columns drift in opposite directions */
+if(window.gsap&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ document.querySelectorAll('.tcol').forEach((c,i)=>{const h=c.scrollHeight/2;gsap.fromTo(c,{y:i%2?-h:0},{y:i%2?0:-h,duration:28+i*4,ease:'none',repeat:-1})})}
+})();
