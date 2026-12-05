@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans/wdth.css">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script>
 /* Tracking hook. Fill the IDs below, nothing loads without cookie consent for "Estatísticas".
    ga4: Google Analytics 4 measurement ID (G-XXXXXXXXXX). metaPixel: Meta Pixel ID (numbers). */
@@ -116,6 +116,23 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
   </div>
 </section>
 
+<!-- WARP CAROUSEL -->
+<section class="dark warp" id="carrossel">
+  <div class="wrap center">
+    <span class="tag lime"><s></s>Conheça o app</span>
+    <h2 class="split big" data-split>Deslize e <span class="acc">explore.</span></h2>
+  </div>
+  <div class="wc" id="wc" aria-roledescription="carrossel">
+    <div class="wc-track" id="wcTrack">
+      <figure class="wc-i"><img src="assets/padrao-home.webp" alt="Perfil padrão" loading="lazy"><figcaption><b>Perfil padrão</b><small>Simples e fácil</small></figcaption></figure>
+      <figure class="wc-i"><img src="assets/premium-home.webp" alt="Perfil premium" loading="lazy"><figcaption><b>Perfil premium</b><small>Muito mais estiloso e moderno</small></figcaption></figure>
+      <figure class="wc-i"><img src="assets/login_roku.jpg" alt="Tela de acesso" loading="lazy"><figcaption><b>Acesso por código</b><small>Código na TV ou QR Code</small></figcaption></figure>
+      <figure class="wc-i"><img src="assets/card-macbook-noma-play.png" alt="Noma Play para Mac" loading="lazy"><figcaption><b>Também no Mac</b><small>Instalador para Mac</small></figcaption></figure>
+    </div>
+    <div class="wc-ctl"><button id="wcPrev" aria-label="Anterior">←</button><div class="wc-dots" id="wcDots"></div><button id="wcNext" aria-label="Próximo">→</button></div>
+  </div>
+</section>
+
 <section class="light how" id="como">
   <div class="wrap">
     <div class="head2"><div><span class="tag"><s></s>Como funciona</span><h2 class="split big" data-split>Quatro passos, <span class="acc">um objetivo:</span> assistir.</h2></div><p data-fade>Do aplicativo na TV até a sua lista, sem complicação.</p></div>
@@ -200,8 +217,9 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
 </section>
 
 <!-- FINAL -->
-<section class="light final">
-  <svg class="waves" aria-hidden="true"></svg>
+<section class="dark final">
+  <div class="tgrid" aria-hidden="true"><div class="tcol"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"></div><div class="tcol"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"></div><div class="tcol"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"></div><div class="tcol"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"><img src="assets/padrao-home.webp" alt="" loading="lazy"><img src="assets/login_roku.jpg" alt="" loading="lazy"><img src="assets/card-macbook-noma-play.png" alt="" loading="lazy"><img src="assets/premium-home.webp" alt="" loading="lazy"></div></div>
+  <div class="fshade"></div>
   <div class="wrap center">
     <img src="assets/nomaapp-logo.png" alt="Noma App" class="flogo">
     <h2 class="split huge" data-split>O futuro <span class="acc">é aqui.</span></h2>
@@ -244,14 +262,14 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
 
 <nav class="lgc" id="lgc" aria-label="Seções">
   <svg class="lgc-line" aria-hidden="true"><path class="lgc-halo" d=""/><path class="lgc-stroke" d=""/></svg>
-  <a href="#hero" data-s="hero">Início</a><a href="#sobre" data-s="sobre">Sobre</a><a href="#galeria" data-s="galeria">Galeria</a><a href="#como" data-s="como">Como</a><a href="#perfis" data-s="perfis">Perfis</a><a href="#plano" data-s="plano">Plano</a><a href="#faq" data-s="faq">FAQ</a>
+  <a href="#hero" data-s="hero">Início</a><a href="#sobre" data-s="sobre">Sobre</a><a href="#galeria" data-s="galeria">Galeria</a><a href="#carrossel" data-s="carrossel">App</a><a href="#como" data-s="como">Como</a><a href="#perfis" data-s="perfis">Perfis</a><a href="#plano" data-s="plano">Plano</a><a href="#faq" data-s="faq">FAQ</a>
 </nav>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="app.js?v=5"></script>
-<script src="fx.js?v=5"></script>
-<script src="chat.js?v=5"></script>
+<script src="app.js?v=6"></script>
+<script src="fx.js?v=6"></script>
+<script src="chat.js?v=6"></script>
 </body>
 </html>
