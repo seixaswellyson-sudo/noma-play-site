@@ -145,3 +145,6 @@ details p{margin-top:14px;color:#c9c4ea;max-width:760px}
 @media(prefers-reduced-motion:reduce){.strip-track,.pcard:before,.chat-fab:after{animation:none}}
 .cprefs[hidden],.chat[hidden],.cookie[hidden]{display:none!important}
 .hero-card{aspect-ratio:4/3.3}.hero-card img{transform:none;object-position:center}
+
+/* fix: .chat is a <section>; neutralize section padding/rounding/margin on the chat panel */
+.chat{padding:0!important;margin-top:0!important;border-radius:26px!important}
