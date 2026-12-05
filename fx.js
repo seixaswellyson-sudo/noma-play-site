@@ -30,11 +30,11 @@ if(window.gsap&&window.ScrollTrigger){
  if(matchMedia('(hover:hover)').matches){const g=document.createElement('div');g.className='glow';document.body.appendChild(g);const gx=gsap.quickTo(g,'x',{duration:.6}),gy=gsap.quickTo(g,'y',{duration:.6});addEventListener('mousemove',e=>{gx(e.clientX);gy(e.clientY)})}}
 /* helix ribbon of app screenshots (21st.dev Helix Ribbon Hero, adapted) */
 if(window.THREE){const T=THREE;
- const SRC=['assets/premium-home.webp','assets/padrao-home.webp','assets/login_roku.jpg','assets/card-macbook-noma-play.png'];
+ const SRC=['assets/premium-home.webp','assets/padrao-home.webp','assets/login_roku.jpg'];
  const W=720,H=450;
  const cards=SRC.map(src=>{const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),t=new T.CanvasTexture(c);t.anisotropy=4;
   const im=new Image();im.onload=()=>{x.clearRect(0,0,W,H);x.save();x.beginPath();x.roundRect(6,6,W-12,H-12,34);x.clip();x.fillStyle='#1d1650';x.fillRect(0,0,W,H);
-   const r=Math.min(W/im.width,H/im.height)*1,fit=src.includes('card-macbook')?Math.min(W/im.width,H/im.height):Math.max(W/im.width,H/im.height);
+   const r=Math.min(W/im.width,H/im.height)*1,fit=Math.max(W/im.width,H/im.height);
    x.drawImage(im,(W-im.width*fit)/2,(H-im.height*fit)/2,im.width*fit,im.height*fit);x.restore();x.lineWidth=6;x.strokeStyle='rgba(255,255,255,.85)';x.beginPath();x.roundRect(6,6,W-12,H-12,34);x.stroke();t.needsUpdate=true};im.src=src;return t});
  document.querySelectorAll('canvas.helix').forEach(hc=>{
   const r=new T.WebGLRenderer({canvas:hc,alpha:true,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,1.5));
