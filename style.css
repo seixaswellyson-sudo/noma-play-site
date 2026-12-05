@@ -180,3 +180,4 @@ details[open] summary:after{transform:rotate(45deg)}details p{margin-top:14px;co
 .btn{animation:pulse 2.8s infinite}
 @keyframes pulse{0%,100%{box-shadow:0 10px 34px -8px rgba(232,32,106,.6)}50%{box-shadow:0 10px 50px -2px rgba(31,176,240,.75)}}
 @media(max-width:700px){.sgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:980px){.nav-links.lgc{display:none}#helix{opacity:.3!important}}
