@@ -28,15 +28,21 @@ if(window.gsap&&window.ScrollTrigger){
   st.addEventListener('mouseleave',()=>gsap.to('.g',{x:0,rotateX:0,duration:.9}))}
  /* cursor glow */
  if(matchMedia('(hover:hover)').matches){const g=document.createElement('div');g.className='glow';document.body.appendChild(g);const gx=gsap.quickTo(g,'x',{duration:.6}),gy=gsap.quickTo(g,'y',{duration:.6});addEventListener('mousemove',e=>{gx(e.clientX);gy(e.clientY)})}}
-/* helix ribbon heroes */
+/* helix ribbon of app screenshots (21st.dev Helix Ribbon Hero, adapted) */
 if(window.THREE){const T=THREE;
+ const SRC=['assets/premium-home.webp','assets/padrao-home.webp','assets/login_roku.jpg','assets/card-macbook-noma-play.png'];
+ const W=720,H=450;
+ const cards=SRC.map(src=>{const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),t=new T.CanvasTexture(c);t.anisotropy=4;
+  const im=new Image();im.onload=()=>{x.clearRect(0,0,W,H);x.save();x.beginPath();x.roundRect(6,6,W-12,H-12,34);x.clip();x.fillStyle='#1d1650';x.fillRect(0,0,W,H);
+   const r=Math.min(W/im.width,H/im.height)*1,fit=src.includes('card-macbook')?Math.min(W/im.width,H/im.height):Math.max(W/im.width,H/im.height);
+   x.drawImage(im,(W-im.width*fit)/2,(H-im.height*fit)/2,im.width*fit,im.height*fit);x.restore();x.lineWidth=6;x.strokeStyle='rgba(255,255,255,.85)';x.beginPath();x.roundRect(6,6,W-12,H-12,34);x.stroke();t.needsUpdate=true};im.src=src;return t});
  document.querySelectorAll('canvas.helix').forEach(hc=>{
   const r=new T.WebGLRenderer({canvas:hc,alpha:true,antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,1.5));
   const sc=new T.Scene(),cam=new T.PerspectiveCamera(45,1,.1,100);cam.position.set(0,0,15);
-  const N=120,geo=new T.PlaneGeometry(1.5,.34),cols=[0xe8206a,0x8050f0,0x1fb0f0,0xc7ff58],g=new T.Group();sc.add(g);const items=[];
-  for(let s=0;s<2;s++)for(let i=0;i<N;i++){const m=new T.Mesh(geo,new T.MeshBasicMaterial({color:cols[(i+s*2)%3],transparent:true,opacity:.8,side:T.DoubleSide}));if(i%23===0)m.material.color.setHex(cols[3]);items.push({m,i,s});g.add(m)}
-  g.rotation.z=-.5;g.position.x=1.5;
+  const N=12,geo=new T.PlaneGeometry(3.0,1.875),g=new T.Group();sc.add(g);const items=[];
+  for(let i=0;i<N;i++){const m=new T.Mesh(geo,new T.MeshBasicMaterial({map:cards[i%cards.length],transparent:true,side:T.DoubleSide}));items.push({m,i});g.add(m)}
+  g.rotation.z=-.35;g.position.x=1.2;
   const size=()=>{const w=hc.clientWidth,h=hc.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};size();addEventListener('resize',size);
   let on=true,sy=0;new IntersectionObserver(e=>on=e[0].isIntersecting).observe(hc);addEventListener('scroll',()=>sy=scrollY,{passive:true});
-  r.setAnimationLoop(t=>{if(!on)return;t*=.001;items.forEach(({m,i,s})=>{const u=i/N,a=u*Math.PI*6+t*.6+s*Math.PI+sy*.004,y=(u-.5)*17;m.position.set(Math.cos(a)*3.4,y,Math.sin(a)*3.4);m.rotation.set(0,-a+Math.PI/2,Math.sin(a+t)*.4)});g.rotation.y=sy*.0015;r.render(sc,cam)})})}
+  r.setAnimationLoop(t=>{if(!on)return;t*=.001;items.forEach(({m,i})=>{const u=i/N,a=u*Math.PI*2*1.6+t*.55+sy*.003,y=(u-.5)*17+Math.sin(t*.5+i)*.2;m.position.set(Math.cos(a)*4.4,y,Math.sin(a)*4.4);m.rotation.set(0,-a+Math.PI/2,Math.sin(a+t)*.12);m.material.opacity=Math.sin(a)>-.3?1:.55});g.rotation.y=sy*.0012;r.render(sc,cam)})})}
 })();
