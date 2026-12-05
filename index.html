@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans/wdth.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <script>
 /* Tracking hook. Fill the IDs below, nothing loads without cookie consent for "Estatísticas".
    ga4: Google Analytics 4 measurement ID (G-XXXXXXXXXX). metaPixel: Meta Pixel ID (numbers). */
@@ -41,7 +41,8 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
 
 <main id="inicio">
 <!-- HERO -->
-<section class="hero light">
+<section class="hero light" id="hero">
+  <canvas class="helix" aria-hidden="true"></canvas>
   <svg class="waves" aria-hidden="true"></svg>
   <div class="hero-in">
     <div class="hero-copy">
@@ -73,7 +74,10 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
 </div></div>
 
 <!-- MANIFESTO -->
+<div class="bigtext" aria-hidden="true"><div class="bt b1">O FUTURO É AQUI · NOMA PLAY · O FUTURO É AQUI · NOMA PLAY ·</div><div class="bt b2 out">PLAYER PREMIUM PARA TV · SEM CANAIS · SÓ A SUA LISTA ·</div></div>
+
 <section class="dark manifesto" id="sobre">
+  <canvas class="helix" aria-hidden="true"></canvas>
   <svg class="waves" aria-hidden="true"></svg>
   <div class="wrap center">
     <span class="tag lime"><s></s>O que é o Noma Play</span>
@@ -97,6 +101,21 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
 </section>
 
 <!-- COMO FUNCIONA -->
+<!-- GALERIA (parallax 3D) -->
+<section class="dark gal" id="galeria">
+  <svg class="waves" aria-hidden="true"></svg>
+  <div class="wrap center">
+    <span class="tag lime"><s></s>Galeria</span>
+    <h2 class="split big" data-split>Veja o app <span class="acc">por dentro.</span></h2>
+    <div class="gal-stage" id="galStage">
+      <figure class="g g1" data-d="0.35"><img src="assets/premium-home.webp" alt="Perfil premium" loading="lazy"><figcaption>Perfil premium</figcaption></figure>
+      <figure class="g g2" data-d="0.8"><img src="assets/padrao-home.webp" alt="Perfil padrão" loading="lazy"><figcaption>Perfil padrão</figcaption></figure>
+      <figure class="g g3" data-d="0.55"><img src="assets/login_roku.jpg" alt="Tela de acesso" loading="lazy"><figcaption>Primeiro contato</figcaption></figure>
+      <figure class="g g4" data-d="1.1"><img src="assets/card-macbook-noma-play.png" alt="Noma Play no Mac" loading="lazy"><figcaption>Também no Mac</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section class="light how" id="como">
   <div class="wrap">
     <div class="head2"><div><span class="tag"><s></s>Como funciona</span><h2 class="split big" data-split>Quatro passos, <span class="acc">um objetivo:</span> assistir.</h2></div><p data-fade>Do aplicativo na TV até a sua lista, sem complicação.</p></div>
@@ -223,11 +242,16 @@ window.NOMA_TRACKING={ga4:"",metaPixel:""};
   <form id="chatForm"><input id="chatIn" autocomplete="off" placeholder="Escreva sua dúvida" aria-label="Sua dúvida"><button class="pill lime" type="submit">Enviar</button></form>
 </section>
 
+<nav class="lgc" id="lgc" aria-label="Seções">
+  <svg class="lgc-line" aria-hidden="true"><path class="lgc-halo" d=""/><path class="lgc-stroke" d=""/></svg>
+  <a href="#hero" data-s="hero">Início</a><a href="#sobre" data-s="sobre">Sobre</a><a href="#galeria" data-s="galeria">Galeria</a><a href="#como" data-s="como">Como</a><a href="#perfis" data-s="perfis">Perfis</a><a href="#plano" data-s="plano">Plano</a><a href="#faq" data-s="faq">FAQ</a>
+</nav>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="app.js"></script>
-<script src="chat.js"></script>
+<script src="app.js?v=3"></script>
+<script src="fx.js?v=3"></script>
+<script src="chat.js?v=3"></script>
 </body>
 </html>
