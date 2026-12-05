@@ -11,13 +11,15 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="progress" id="prog"></div>
 <div class="grain"></div>
 <div class="cursor" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="Noma Play"><img src="assets/nomaapp-logo.png" alt="Noma App"><span>Play</span></a>
-  <nav class="nav-links">
-    <a href="#como">Como funciona</a><a href="#perfis">Perfis</a><a href="#plataformas">Plataformas</a><a href="#planos">Plano</a><a href="#faq">Perguntas</a>
+  <nav class="nav-links lgc" id="lgc" aria-label="Seções">
+    <svg class="lgc-line" aria-hidden="true"><path class="lgc-halo" d=""/><path class="lgc-stroke" d=""/></svg>
+    <a href="#como" data-s="como"><i>▣</i>Como funciona</a><a href="#perfis" data-s="perfis"><i>◐</i>Perfis</a><a href="#plataformas" data-s="plataformas"><i>◎</i>Plataformas</a><a href="#planos" data-s="planos"><i>◆</i>Plano</a><a href="#faq" data-s="faq"><i>?</i>Perguntas</a>
   </nav>
   <a class="btn btn-sm" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Ativar ou renovar</a>
   <button class="burger" id="burger" aria-label="Abrir menu"><i></i><i></i></button>
@@ -37,6 +39,7 @@
 <section class="hero">
   <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
   <canvas id="stars"></canvas>
+  <canvas id="helix" aria-hidden="true"></canvas>
   <div class="hero-copy">
     <span class="eyebrow" data-split-fade>Seu aplicativo para TV</span>
     <h1 class="split" data-split>Assista à sua lista <em>na TV.</em></h1>
@@ -67,6 +70,36 @@
     <span>LG webOS</span><span>Samsung Smart TV</span><span>Android TV</span><span>Google TV</span><span>Fire TV</span><span>Roku</span><span>macOS</span><span>Windows</span>
   </div>
 </section>
+
+
+<section class="sec cscroll" id="tela">
+  <div class="wrap">
+    <span class="eyebrow">Na sua TV</span>
+    <h2 class="split center" data-split>A interface inteira, <em>em foco.</em></h2>
+    <div class="cs-stage"><div class="cs-card" id="csCard"><div class="cs-bar"><i></i><i></i><i></i></div><img src="assets/padrao-home.webp" alt="Noma Play, tela inicial" loading="lazy"></div></div>
+  </div>
+</section>
+
+<section class="sec gal" id="galeria">
+  <div class="wrap">
+    <span class="eyebrow">Por dentro do app</span>
+    <h2 class="split" data-split>Cada tela, <em>com cuidado.</em></h2>
+    <div class="gal-stage" id="galStage">
+      <figure class="g g1" data-d="0.35"><img src="assets/premium-home.webp" alt="Perfil premium" loading="lazy"><figcaption>Perfil premium</figcaption></figure>
+      <figure class="g g3" data-d="0.55"><img src="assets/login_roku.jpg" alt="Tela de acesso" loading="lazy"><figcaption>Primeiro contato</figcaption></figure>
+      <figure class="g g4" data-d="1.1"><img src="assets/padrao-home.webp" alt="Perfil padrão" loading="lazy"><figcaption>Perfil padrão</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+
+<section class="bigtext" aria-hidden="true"><div class="bt b1"><span>O FUTURO É AQUI · O FUTURO É AQUI · O FUTURO É AQUI ·</span></div><div class="bt b2"><span>NOMA PLAY · NOMA PLAY · NOMA PLAY · NOMA PLAY ·</span></div></section>
+<section class="stats"><div class="wrap sgrid">
+ <div><b data-n="7">0</b><span>dias grátis*</span></div>
+ <div><b data-n="12">0</b><span>meses por ativação</span></div>
+ <div><b data-n="8">0</b><span>plataformas</span></div>
+ <div><b>R$ <u data-n="24.9" data-d="2">0</u></b><span>por ano</span></div>
+</div></section>
 
 <section class="sec" id="sobre">
   <div class="wrap two">
@@ -147,6 +180,7 @@
 <section class="sec price" id="planos">
   <div class="wrap">
     <div class="price-card tilt">
+      <div class="coin" id="coin"><canvas></canvas></div>
       <span class="eyebrow">Plano</span>
       <h2>R$ 24,90<small> / ano</small></h2>
       <p>Assine ou renove por R$ 24,90 ao ano. Aparelhos elegíveis têm direito a 7 dias grátis.</p>
@@ -212,6 +246,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="app.js"></script>
 </body>
