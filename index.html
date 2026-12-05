@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noma Play | Assista à sua lista na TV</title>
+<meta name="description" content="Noma Play é o player premium para organizar e assistir à sua lista na TV. Interface feita para tela grande e controle remoto. 7 dias grátis. O aplicativo não inclui canais.">
+<link rel="icon" href="assets/nomaapp-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<div class="cursor" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Noma Play"><img src="assets/nomaapp-logo.png" alt="Noma App"><span>Play</span></a>
+  <nav class="nav-links">
+    <a href="#como">Como funciona</a><a href="#perfis">Perfis</a><a href="#plataformas">Plataformas</a><a href="#planos">Plano</a><a href="#faq">Perguntas</a>
+  </nav>
+  <a class="btn btn-sm" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Ativar ou renovar</a>
+  <button class="burger" id="burger" aria-label="Abrir menu"><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="#como" data-m>Como funciona</a>
+  <a href="#perfis" data-m>Perfis</a>
+  <a href="#plataformas" data-m>Plataformas</a>
+  <a href="#planos" data-m>Plano</a>
+  <a href="#parceiros" data-m>Parceiros</a>
+  <a href="#faq" data-m>Perguntas</a>
+  <p>O futuro é aqui.</p>
+</div>
+
+<main id="top">
+<section class="hero">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <canvas id="stars"></canvas>
+  <div class="hero-copy">
+    <span class="eyebrow" data-split-fade>Seu aplicativo para TV</span>
+    <h1 class="split" data-split>Assista à sua lista <em>na TV.</em></h1>
+    <p class="lead" data-fade>Instale o Noma Play, adicione a lista do seu fornecedor e navegue por uma interface feita para tela grande e controle remoto.</p>
+    <div class="cta-row" data-fade>
+      <a class="btn" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Configurar minha lista</a>
+      <a class="btn ghost" href="#como">Ver como funciona</a>
+    </div>
+    <ul class="chips" data-fade>
+      <li>7 dias grátis*</li><li>R$ 24,90 por ano</li><li>Controle parental</li>
+    </ul>
+  </div>
+  <div class="hero-visual" id="tv">
+    <div class="tv-frame">
+      <img src="assets/premium-home.webp" alt="Tela inicial do Noma Play na TV" width="1672" height="941">
+      <div class="tv-glare"></div>
+    </div>
+    <div class="tv-stand"></div>
+    <div class="float f1"><b>Ativo</b><small>Status da playlist</small></div>
+    <div class="float f2"><b>Controle remoto</b><small>Navegação pensada para o OK</small></div>
+  </div>
+  <div class="scroll-hint">Role<i></i></div>
+</section>
+
+<section class="marquee" aria-label="Plataformas">
+  <div class="track">
+    <span>LG webOS</span><span>Samsung Smart TV</span><span>Android TV</span><span>Google TV</span><span>Fire TV</span><span>Roku</span><span>macOS</span><span>Windows</span>
+    <span>LG webOS</span><span>Samsung Smart TV</span><span>Android TV</span><span>Google TV</span><span>Fire TV</span><span>Roku</span><span>macOS</span><span>Windows</span>
+  </div>
+</section>
+
+<section class="sec" id="sobre">
+  <div class="wrap two">
+    <div>
+      <span class="eyebrow">O que é</span>
+      <h2 class="split" data-split>Um player premium. <em>Nada além disso.</em></h2>
+    </div>
+    <div>
+      <p class="big" data-fade>O Noma Play é um aplicativo para assistir à lista que você já usa. Você instala no aparelho e informa os dados da lista do seu fornecedor.</p>
+      <p class="note" data-fade><b>Importante:</b> o aplicativo não inclui canais nem listas. O conteúdo vem do seu provedor, e a Noma Play não fornece, hospeda, transmite, vende ou distribui conteúdo audiovisual.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec feat">
+  <div class="wrap">
+    <span class="eyebrow">Recursos</span>
+    <h2 class="split" data-split>Feito para <em>tela grande.</em></h2>
+    <div class="grid">
+      <article class="card tilt"><span class="ic">▣</span><h3>Interface premium para TV</h3><p>Menus, capas e destaques organizados para leitura clara à distância.</p></article>
+      <article class="card tilt"><span class="ic">◎</span><h3>Navegação por controle remoto</h3><p>Cada tela foi pensada para o controle da sua TV, sem fricção.</p></article>
+      <article class="card tilt"><span class="ic">☷</span><h3>Conteúdo por seções</h3><p>Ao vivo, filmes e séries organizados em seções fáceis de encontrar.</p></article>
+      <article class="card tilt"><span class="ic">▶</span><h3>Reprodução de mídia compatível</h3><p>Um player estável para reproduzir o conteúdo da sua lista.</p></article>
+      <article class="card tilt"><span class="ic">◆</span><h3>Controle parental</h3><p>Mais tranquilidade para quem divide a TV com a família.</p></article>
+      <article class="card tilt"><span class="ic">✓</span><h3>Verificação de conexão</h3><p>O app avisa quando a internet precisa de atenção, para você não ficar no escuro.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec how" id="como">
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2 class="split" data-split>Comece pela sua <em>TV.</em></h2>
+    <div class="steps">
+      <div class="step"><i>01</i><h3>Instale o Noma Play</h3><p>Procure por NomaPlay na loja de apps da sua TV e abra o aplicativo.</p></div>
+      <div class="step"><i>02</i><h3>Veja o código da tela</h3><p>Anote o código que aparece na TV, ou leia o QR Code com o celular para vincular.</p></div>
+      <div class="step"><i>03</i><h3>Adicione sua lista</h3><p>Informe provedor, usuário e senha, o endereço do servidor ou o link da lista que você recebeu.</p></div>
+      <div class="step"><i>04</i><h3>Assista</h3><p>Se o aparelho tiver direito ao teste, os 7 dias grátis começam ao salvar a primeira lista válida.</p></div>
+    </div>
+    <div class="login-shot tilt"><img src="assets/login_roku.jpg" alt="Tela de acesso do Noma Play" loading="lazy"><span>Tela de acesso, com código e QR de login</span></div>
+  </div>
+</section>
+
+<section class="sec profiles" id="perfis">
+  <div class="wrap">
+    <span class="eyebrow">Dois perfis</span>
+    <h2 class="split" data-split>Escolha como você <em>navega.</em></h2>
+    <p class="lead center" data-fade>O Noma Play tem dois perfis de interface. O padrão é simples e fácil. O premium é muito mais estiloso e moderno.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-p="padrao" role="tab">Padrão</button>
+      <button class="tab" data-p="premium" role="tab">Premium</button>
+      <i class="tab-ind"></i>
+    </div>
+    <div class="prof-stage">
+      <img class="pimg on" id="p-padrao" src="assets/padrao-home.webp" alt="Perfil padrão" loading="lazy">
+      <img class="pimg" id="p-premium" src="assets/premium-home.webp" alt="Perfil premium" loading="lazy">
+    </div>
+    <p class="cap" id="cap">Padrão: simples e fácil de usar.</p>
+  </div>
+</section>
+
+<section class="sec plat" id="plataformas">
+  <div class="wrap">
+    <span class="eyebrow">Plataformas</span>
+    <h2 class="split" data-split>Em diferentes telas e <em>plataformas.</em></h2>
+    <div class="plat-grid">
+      <div class="p"><h3>Samsung</h3><p>Abra a Samsung Apps na TV e procure por NomaPlay.</p></div>
+      <div class="p"><h3>LG</h3><p>Abra a LG Content Store na TV e procure por NomaPlay.</p></div>
+      <div class="p"><h3>Android TV e Google TV</h3><p>Abra a Google Play Store no aparelho e procure por NomaPlay.</p><a href="https://play.google.com/store/apps/details?id=com.nomaplay" target="_blank" rel="noopener">Ver na Google Play ↗</a></div>
+      <div class="p"><h3>Fire TV</h3><p>Abra a Amazon Appstore no aparelho e procure por NomaPlay.</p></div>
+      <div class="p"><h3>Roku</h3><p>Abra a Loja de canais no aparelho e procure por NomaPlay.</p></div>
+      <div class="p mac"><img src="assets/card-macbook-noma-play.png" alt="Noma Play para MacBook" loading="lazy"><h3>Mac e Windows</h3><p>Instalador para macOS e instalação assistida no Windows, pelo suporte.</p></div>
+    </div>
+    <p class="fine">A disponibilidade do aplicativo pode variar conforme o modelo da TV.</p>
+  </div>
+</section>
+
+<section class="sec price" id="planos">
+  <div class="wrap">
+    <div class="price-card tilt">
+      <span class="eyebrow">Plano</span>
+      <h2>R$ 24,90<small> / ano</small></h2>
+      <p>Assine ou renove por R$ 24,90 ao ano. Aparelhos elegíveis têm direito a 7 dias grátis.</p>
+      <ul><li>12 meses por aparelho</li><li>Teste de 7 dias para aparelhos elegíveis</li><li>A assinatura não inclui canais ou listas</li></ul>
+      <a class="btn" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Ativar ou renovar</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec partners" id="parceiros">
+  <div class="wrap two">
+    <div>
+      <span class="eyebrow">Revendas e parceiros</span>
+      <h2 class="split" data-split>Uma experiência que <em>valoriza o seu negócio.</em></h2>
+    </div>
+    <div>
+      <p class="big" data-fade>Revende ativações do Noma Play? Crie seu Painel de Revenda e ofereça 7 dias grátis por dispositivo elegível. Créditos, clientes, validades e renovações em um só lugar.</p>
+      <div class="cta-row" data-fade>
+        <a class="btn" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Quero ser parceiro</a>
+        <a class="btn ghost" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Área do revendedor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="wrap narrow">
+    <span class="eyebrow">Perguntas</span>
+    <h2 class="split" data-split>Conheça melhor o <em>Noma Play.</em></h2>
+    <details><summary>O que é o Noma Play?</summary><p>É um aplicativo para assistir à lista que você já usa. Instale no seu aparelho e informe os dados da lista do seu fornecedor.</p></details>
+    <details><summary>O aplicativo inclui canais?</summary><p>Não. A assinatura do aplicativo não inclui canais ou listas. Use sua própria lista ou a lista do seu provedor.</p></details>
+    <details><summary>Quanto custa?</summary><p>R$ 24,90 ao ano. Aparelhos elegíveis têm direito a 7 dias grátis, que começam quando você salva a primeira lista válida.</p></details>
+    <details><summary>Como vinculo minha TV?</summary><p>Abra o Noma Play na TV e anote o código da tela. Para configurar pelo celular, leia o QR Code de login. Também dá para digitar o provedor, usuário e senha direto no aparelho.</p></details>
+    <details><summary>Onde baixo o aplicativo?</summary><p>Procure por NomaPlay na loja da sua TV: Samsung Apps, LG Content Store, Google Play, Amazon Appstore ou Loja de canais da Roku. Há também instalador para Mac.</p></details>
+    <details><summary>Crianças podem usar?</summary><p>O uso por crianças e adolescentes deve ter autorização e acompanhamento de um responsável legal. O app conta com controle parental.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="orb o2"></div>
+  <img src="assets/nomaapp-logo.png" alt="Noma App">
+  <h2 class="split" data-split>O futuro é <em>aqui.</em></h2>
+  <a class="btn" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Configurar minha lista</a>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><img src="assets/nomaapp-logo.png" alt="Noma App" class="flogo"><p>O futuro é aqui.</p></div>
+    <div class="fl">
+      <a href="https://www.nomaplay.com/termos_de_uso.html" target="_blank" rel="noopener">Termos de uso</a>
+      <a href="https://www.nomaplay.com/politica-privacidade.html" target="_blank" rel="noopener">Política de privacidade</a>
+      <a href="https://www.nomaplay.com/" target="_blank" rel="noopener">Site oficial</a>
+    </div>
+  </div>
+  <p class="legal">* Teste de 7 dias para aparelhos elegíveis. A Noma Play é uma plataforma de reprodução de mídia e não fornece, hospeda, transmite, vende ou distribui conteúdo audiovisual. O conteúdo é de responsabilidade do provedor e do usuário. Proposta de design em pré-visualização.</p>
+</footer>
+
+<div class="cookie" id="cookie" hidden>
+  <p>Este site usa apenas armazenamento local essencial para lembrar esta escolha. Veja a <a href="https://www.nomaplay.com/politica-privacidade.html" target="_blank" rel="noopener">política de privacidade</a>.</p>
+  <button class="btn btn-sm" id="cookie-ok">Entendi</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
