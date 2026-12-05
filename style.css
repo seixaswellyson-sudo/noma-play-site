@@ -215,3 +215,6 @@ details p{margin-top:14px;color:#c9c4ea;max-width:760px}
 .tcol img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:18px;border:2px solid rgba(255,255,255,.25);box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
 .fshade{position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 50%,rgba(20,14,56,.92),rgba(20,14,56,.55) 70%,rgba(20,14,56,.85));z-index:1}
 .final .wrap{position:relative;z-index:2}
+.hero-card figcaption,.hero-card figcaption b,.hero-card figcaption small{color:#fff!important}
+.hero-card figcaption{background:rgba(20,14,56,.82)!important}
+@media(max-width:700px){.wc-track{height:230px}.warp{padding-bottom:70px}}
