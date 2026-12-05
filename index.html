@@ -4,156 +4,121 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Noma Play | Assista à sua lista na TV</title>
-<meta name="description" content="Noma Play é o player premium para organizar e assistir à sua lista na TV. Interface feita para tela grande e controle remoto. 7 dias grátis. O aplicativo não inclui canais.">
+<meta name="description" content="Noma Play: o player premium para assistir à sua lista na TV. Interface feita para tela grande e controle remoto. R$ 24,90 por ano, 7 dias grátis para aparelhos elegíveis. O aplicativo não inclui canais.">
+<meta name="theme-color" content="#140e38">
 <link rel="icon" href="assets/nomaapp-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans/wdth.css">
 <link rel="stylesheet" href="style.css">
+<script>
+/* Tracking hook. Fill the IDs below, nothing loads without cookie consent for "Estatísticas".
+   ga4: Google Analytics 4 measurement ID (G-XXXXXXXXXX). metaPixel: Meta Pixel ID (numbers). */
+window.NOMA_TRACKING={ga4:"",metaPixel:""};
+</script>
 </head>
 <body>
 <div class="progress" id="prog"></div>
-<div class="grain"></div>
 <div class="cursor" aria-hidden="true"></div>
 
-<header class="nav" id="nav">
-  <a class="brand" href="#top" aria-label="Noma Play"><img src="assets/nomaapp-logo.png" alt="Noma App"><span>Play</span></a>
-  <nav class="nav-links lgc" id="lgc" aria-label="Seções">
-    <svg class="lgc-line" aria-hidden="true"><path class="lgc-halo" d=""/><path class="lgc-stroke" d=""/></svg>
-    <a href="#como" data-s="como"><i>▣</i>Como funciona</a><a href="#perfis" data-s="perfis"><i>◐</i>Perfis</a><a href="#plataformas" data-s="plataformas"><i>◎</i>Plataformas</a><a href="#planos" data-s="planos"><i>◆</i>Plano</a><a href="#faq" data-s="faq"><i>?</i>Perguntas</a>
-  </nav>
-  <a class="btn btn-sm" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Ativar ou renovar</a>
-  <button class="burger" id="burger" aria-label="Abrir menu"><i></i><i></i></button>
+<header class="top" id="top-bar">
+  <a class="btn btn-lime" href="https://www.nomaplay.com/" target="_blank" rel="noopener" data-track="cta_topbar">Quero começar <i>↗</i></a>
+  <a class="logo" href="#inicio" aria-label="Noma Play"><img src="assets/nomaapp-logo.png" alt="Noma App"><b>PLAY</b></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i></button>
 </header>
 
 <div class="menu" id="menu" aria-hidden="true">
-  <a href="#como" data-m>Como funciona</a>
-  <a href="#perfis" data-m>Perfis</a>
-  <a href="#plataformas" data-m>Plataformas</a>
-  <a href="#planos" data-m>Plano</a>
-  <a href="#parceiros" data-m>Parceiros</a>
-  <a href="#faq" data-m>Perguntas</a>
+  <nav>
+    <a href="#como" data-m><em>01</em>Como funciona</a>
+    <a href="#perfis" data-m><em>02</em>Perfis</a>
+    <a href="#plataformas" data-m><em>03</em>Plataformas</a>
+    <a href="#plano" data-m><em>04</em>Plano</a>
+    <a href="#parceiros" data-m><em>05</em>Parceiros</a>
+    <a href="#faq" data-m><em>06</em>Perguntas</a>
+  </nav>
   <p>O futuro é aqui.</p>
 </div>
 
-<main id="top">
-<section class="hero">
-  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
-  <canvas id="stars"></canvas>
-  <canvas id="helix" aria-hidden="true"></canvas>
-  <div class="hero-copy">
-    <span class="eyebrow" data-split-fade>Seu aplicativo para TV</span>
-    <h1 class="split" data-split>Assista à sua lista <em>na TV.</em></h1>
-    <p class="lead" data-fade>Instale o Noma Play, adicione a lista do seu fornecedor e navegue por uma interface feita para tela grande e controle remoto.</p>
-    <div class="cta-row" data-fade>
-      <a class="btn" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Configurar minha lista</a>
-      <a class="btn ghost" href="#como">Ver como funciona</a>
+<main id="inicio">
+<!-- HERO -->
+<section class="hero light">
+  <svg class="waves" aria-hidden="true"></svg>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <span class="tag"><s></s>Aplicativo para TV</span>
+      <h1 class="split" data-split>Assista à sua lista <span class="acc">na TV.</span></h1>
+      <p class="sub" data-fade>Instale o Noma Play, adicione a lista do seu fornecedor e navegue por uma interface feita para tela grande e controle remoto.</p>
+      <div class="cta-row" data-fade>
+        <a class="btn btn-lime btn-lg" href="https://www.nomaplay.com/" target="_blank" rel="noopener" data-track="cta_hero">Configurar minha lista <i>↗</i></a>
+        <span class="chk">✓ 7 dias grátis para aparelhos elegíveis*</span>
+      </div>
     </div>
-    <ul class="chips" data-fade>
-      <li>7 dias grátis*</li><li>R$ 24,90 por ano</li><li>Controle parental</li>
-    </ul>
-  </div>
-  <div class="hero-visual" id="tv">
-    <div class="tv-frame">
+    <figure class="hero-card" id="heroCard">
       <img src="assets/premium-home.webp" alt="Tela inicial do Noma Play na TV" width="1672" height="941">
-      <div class="tv-glare"></div>
+      <figcaption><b>Noma Play</b><small>Perfil premium · tela inicial</small></figcaption>
+    </figure>
+  </div>
+  <div class="hero-stats" data-fade>
+    <div><b data-n="7">0</b><span>dias grátis*</span></div>
+    <div><b>R$ <u data-n="24.9" data-d="2">0</u></b><span>por ano</span></div>
+    <div><b data-n="8">0</b><span>plataformas</span></div>
+    <div><b data-n="12">0</b><span>meses por ativação</span></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="strip" aria-hidden="true"><div class="strip-track">
+  <span>7 dias grátis*</span><s></s><span>R$ 24,90 por ano</span><s></s><span>Controle parental</span><s></s><span>Feito para controle remoto</span><s></s><span>O futuro é aqui</span><s></s>
+  <span>7 dias grátis*</span><s></s><span>R$ 24,90 por ano</span><s></s><span>Controle parental</span><s></s><span>Feito para controle remoto</span><s></s><span>O futuro é aqui</span><s></s>
+</div></div>
+
+<!-- MANIFESTO -->
+<section class="dark manifesto" id="sobre">
+  <svg class="waves" aria-hidden="true"></svg>
+  <div class="wrap center">
+    <span class="tag lime"><s></s>O que é o Noma Play</span>
+    <h2 class="split big" data-split>Um player premium para a sua TV. <span class="acc">Sem canais.</span> Só a sua lista.</h2>
+    <p class="by" data-fade>Você usa a lista do seu fornecedor. A Noma Play não fornece, hospeda, transmite, vende ou distribui conteúdo.</p>
+    <div class="trio">
+      <div><h3>Interface premium</h3><p>Menus, capas e destaques organizados para leitura clara à distância.</p></div>
+      <div><h3>Controle remoto</h3><p>Navegação pensada para o controle da sua TV, tela por tela.</p></div>
+      <div><h3>Controle parental</h3><p>Mais tranquilidade para quem divide a TV com a família.</p></div>
     </div>
-    <div class="tv-stand"></div>
-    <div class="float f1"><b>Ativo</b><small>Status da playlist</small></div>
-    <div class="float f2"><b>Controle remoto</b><small>Navegação pensada para o OK</small></div>
-  </div>
-  <div class="scroll-hint">Role<i></i></div>
-</section>
-
-<section class="marquee" aria-label="Plataformas">
-  <div class="track">
-    <span>LG webOS</span><span>Samsung Smart TV</span><span>Android TV</span><span>Google TV</span><span>Fire TV</span><span>Roku</span><span>macOS</span><span>Windows</span>
-    <span>LG webOS</span><span>Samsung Smart TV</span><span>Android TV</span><span>Google TV</span><span>Fire TV</span><span>Roku</span><span>macOS</span><span>Windows</span>
   </div>
 </section>
 
-
-<section class="sec cscroll" id="tela">
+<!-- TV (container scroll) -->
+<section class="light tvsec" id="tela">
   <div class="wrap">
-    <span class="eyebrow">Na sua TV</span>
-    <h2 class="split center" data-split>A interface inteira, <em>em foco.</em></h2>
-    <div class="cs-stage"><div class="cs-card" id="csCard"><div class="cs-bar"><i></i><i></i><i></i></div><img src="assets/padrao-home.webp" alt="Noma Play, tela inicial" loading="lazy"></div></div>
+    <span class="tag"><s></s>Na sua TV</span>
+    <h2 class="split big" data-split>A interface inteira, <span class="acc">em foco.</span></h2>
+    <div class="cs-stage"><div class="cs-card" id="csCard"><img src="assets/padrao-home.webp" alt="Noma Play, perfil padrão" loading="lazy"></div></div>
   </div>
 </section>
 
-<section class="sec gal" id="galeria">
+<!-- COMO FUNCIONA -->
+<section class="light how" id="como">
   <div class="wrap">
-    <span class="eyebrow">Por dentro do app</span>
-    <h2 class="split" data-split>Cada tela, <em>com cuidado.</em></h2>
-    <div class="gal-stage" id="galStage">
-      <figure class="g g1" data-d="0.35"><img src="assets/premium-home.webp" alt="Perfil premium" loading="lazy"><figcaption>Perfil premium</figcaption></figure>
-      <figure class="g g3" data-d="0.55"><img src="assets/login_roku.jpg" alt="Tela de acesso" loading="lazy"><figcaption>Primeiro contato</figcaption></figure>
-      <figure class="g g4" data-d="1.1"><img src="assets/padrao-home.webp" alt="Perfil padrão" loading="lazy"><figcaption>Perfil padrão</figcaption></figure>
+    <div class="head2"><div><span class="tag"><s></s>Como funciona</span><h2 class="split big" data-split>Quatro passos, <span class="acc">um objetivo:</span> assistir.</h2></div><p data-fade>Do aplicativo na TV até a sua lista, sem complicação.</p></div>
+    <div class="cards">
+      <article class="nc"><i>01</i><h3>Instale</h3><p>Procure por NomaPlay na loja de apps da sua TV e abra o aplicativo.</p></article>
+      <article class="nc"><i>02</i><h3>Veja o código</h3><p>Anote o código da tela ou leia o QR Code com o celular para vincular.</p></article>
+      <article class="nc"><i>03</i><h3>Adicione a lista</h3><p>Informe provedor, usuário e senha, o endereço do servidor ou o link da lista.</p></article>
+      <article class="nc"><i>04</i><h3>Assista</h3><p>Se o aparelho tiver direito ao teste, os 7 dias grátis começam ao salvar a primeira lista válida.</p></article>
     </div>
+    <figure class="shot"><img src="assets/login_roku.jpg" alt="Tela de acesso do Noma Play com código e QR" loading="lazy"><figcaption>Tela de acesso, com código e QR de login</figcaption></figure>
   </div>
 </section>
 
-
-<section class="bigtext" aria-hidden="true"><div class="bt b1"><span>O FUTURO É AQUI · O FUTURO É AQUI · O FUTURO É AQUI ·</span></div><div class="bt b2"><span>NOMA PLAY · NOMA PLAY · NOMA PLAY · NOMA PLAY ·</span></div></section>
-<section class="stats"><div class="wrap sgrid">
- <div><b data-n="7">0</b><span>dias grátis*</span></div>
- <div><b data-n="12">0</b><span>meses por ativação</span></div>
- <div><b data-n="8">0</b><span>plataformas</span></div>
- <div><b>R$ <u data-n="24.9" data-d="2">0</u></b><span>por ano</span></div>
-</div></section>
-
-<section class="sec" id="sobre">
-  <div class="wrap two">
-    <div>
-      <span class="eyebrow">O que é</span>
-      <h2 class="split" data-split>Um player premium. <em>Nada além disso.</em></h2>
-    </div>
-    <div>
-      <p class="big" data-fade>O Noma Play é um aplicativo para assistir à lista que você já usa. Você instala no aparelho e informa os dados da lista do seu fornecedor.</p>
-      <p class="note" data-fade><b>Importante:</b> o aplicativo não inclui canais nem listas. O conteúdo vem do seu provedor, e a Noma Play não fornece, hospeda, transmite, vende ou distribui conteúdo audiovisual.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec feat">
-  <div class="wrap">
-    <span class="eyebrow">Recursos</span>
-    <h2 class="split" data-split>Feito para <em>tela grande.</em></h2>
-    <div class="grid">
-      <article class="card tilt"><span class="ic">▣</span><h3>Interface premium para TV</h3><p>Menus, capas e destaques organizados para leitura clara à distância.</p></article>
-      <article class="card tilt"><span class="ic">◎</span><h3>Navegação por controle remoto</h3><p>Cada tela foi pensada para o controle da sua TV, sem fricção.</p></article>
-      <article class="card tilt"><span class="ic">☷</span><h3>Conteúdo por seções</h3><p>Ao vivo, filmes e séries organizados em seções fáceis de encontrar.</p></article>
-      <article class="card tilt"><span class="ic">▶</span><h3>Reprodução de mídia compatível</h3><p>Um player estável para reproduzir o conteúdo da sua lista.</p></article>
-      <article class="card tilt"><span class="ic">◆</span><h3>Controle parental</h3><p>Mais tranquilidade para quem divide a TV com a família.</p></article>
-      <article class="card tilt"><span class="ic">✓</span><h3>Verificação de conexão</h3><p>O app avisa quando a internet precisa de atenção, para você não ficar no escuro.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="sec how" id="como">
-  <div class="wrap">
-    <span class="eyebrow">Como funciona</span>
-    <h2 class="split" data-split>Comece pela sua <em>TV.</em></h2>
-    <div class="steps">
-      <div class="step"><i>01</i><h3>Instale o Noma Play</h3><p>Procure por NomaPlay na loja de apps da sua TV e abra o aplicativo.</p></div>
-      <div class="step"><i>02</i><h3>Veja o código da tela</h3><p>Anote o código que aparece na TV, ou leia o QR Code com o celular para vincular.</p></div>
-      <div class="step"><i>03</i><h3>Adicione sua lista</h3><p>Informe provedor, usuário e senha, o endereço do servidor ou o link da lista que você recebeu.</p></div>
-      <div class="step"><i>04</i><h3>Assista</h3><p>Se o aparelho tiver direito ao teste, os 7 dias grátis começam ao salvar a primeira lista válida.</p></div>
-    </div>
-    <div class="login-shot tilt"><img src="assets/login_roku.jpg" alt="Tela de acesso do Noma Play" loading="lazy"><span>Tela de acesso, com código e QR de login</span></div>
-  </div>
-</section>
-
-<section class="sec profiles" id="perfis">
-  <div class="wrap">
-    <span class="eyebrow">Dois perfis</span>
-    <h2 class="split" data-split>Escolha como você <em>navega.</em></h2>
-    <p class="lead center" data-fade>O Noma Play tem dois perfis de interface. O padrão é simples e fácil. O premium é muito mais estiloso e moderno.</p>
-    <div class="tabs" role="tablist">
-      <button class="tab on" data-p="padrao" role="tab">Padrão</button>
-      <button class="tab" data-p="premium" role="tab">Premium</button>
-      <i class="tab-ind"></i>
-    </div>
-    <div class="prof-stage">
+<!-- PERFIS -->
+<section class="dark profiles" id="perfis">
+  <svg class="waves" aria-hidden="true"></svg>
+  <div class="wrap center">
+    <span class="tag lime"><s></s>Dois perfis</span>
+    <h2 class="split big" data-split>Escolha como você <span class="acc">navega.</span></h2>
+    <p class="sub c" data-fade>O padrão é simples e fácil. O premium é muito mais estiloso e moderno.</p>
+    <div class="tabs" role="tablist"><button class="tab on" data-p="padrao" role="tab">Padrão</button><button class="tab" data-p="premium" role="tab">Premium</button><i class="tab-ind"></i></div>
+    <div class="stage">
       <img class="pimg on" id="p-padrao" src="assets/padrao-home.webp" alt="Perfil padrão" loading="lazy">
       <img class="pimg" id="p-premium" src="assets/premium-home.webp" alt="Perfil premium" loading="lazy">
     </div>
@@ -161,93 +126,108 @@
   </div>
 </section>
 
-<section class="sec plat" id="plataformas">
+<!-- PLATAFORMAS -->
+<section class="light plat" id="plataformas">
   <div class="wrap">
-    <span class="eyebrow">Plataformas</span>
-    <h2 class="split" data-split>Em diferentes telas e <em>plataformas.</em></h2>
-    <div class="plat-grid">
+    <div class="head2"><div><span class="tag"><s></s>Plataformas</span><h2 class="split big" data-split>Em diferentes telas e <span class="acc">plataformas.</span></h2></div><p data-fade>A disponibilidade do aplicativo pode variar conforme o modelo da TV.</p></div>
+    <div class="pgrid">
       <div class="p"><h3>Samsung</h3><p>Abra a Samsung Apps na TV e procure por NomaPlay.</p></div>
       <div class="p"><h3>LG</h3><p>Abra a LG Content Store na TV e procure por NomaPlay.</p></div>
-      <div class="p"><h3>Android TV e Google TV</h3><p>Abra a Google Play Store no aparelho e procure por NomaPlay.</p><a href="https://play.google.com/store/apps/details?id=com.nomaplay" target="_blank" rel="noopener">Ver na Google Play ↗</a></div>
+      <div class="p"><h3>Android TV e Google TV</h3><p>Abra a Google Play Store no aparelho e procure por NomaPlay.</p><a href="https://play.google.com/store/apps/details?id=com.nomaplay" target="_blank" rel="noopener" data-track="play_store">Ver na Google Play ↗</a></div>
       <div class="p"><h3>Fire TV</h3><p>Abra a Amazon Appstore no aparelho e procure por NomaPlay.</p></div>
       <div class="p"><h3>Roku</h3><p>Abra a Loja de canais no aparelho e procure por NomaPlay.</p></div>
-      <div class="p mac"><img src="assets/card-macbook-noma-play.png" alt="Noma Play para MacBook" loading="lazy"><h3>Mac e Windows</h3><p>Instalador para macOS e instalação assistida no Windows, pelo suporte.</p></div>
+      <div class="p macp"><img src="assets/card-macbook-noma-play.png" alt="Noma Play para MacBook" loading="lazy"><h3>Mac e Windows</h3><p>Instalador para macOS. No Windows, instalação assistida pelo suporte.</p></div>
     </div>
-    <p class="fine">A disponibilidade do aplicativo pode variar conforme o modelo da TV.</p>
   </div>
 </section>
 
-<section class="sec price" id="planos">
-  <div class="wrap">
-    <div class="price-card tilt">
+<!-- PLANO -->
+<section class="dark price" id="plano">
+  <svg class="waves" aria-hidden="true"></svg>
+  <div class="wrap center">
+    <span class="tag lime"><s></s>Plano</span>
+    <h2 class="split big" data-split>Ative ou renove <span class="acc">por ano.</span></h2>
+    <div class="pcard">
       <div class="coin" id="coin"><canvas></canvas></div>
-      <span class="eyebrow">Plano</span>
-      <h2>R$ 24,90<small> / ano</small></h2>
-      <p>Assine ou renove por R$ 24,90 ao ano. Aparelhos elegíveis têm direito a 7 dias grátis.</p>
-      <ul><li>12 meses por aparelho</li><li>Teste de 7 dias para aparelhos elegíveis</li><li>A assinatura não inclui canais ou listas</li></ul>
-      <a class="btn" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Ativar ou renovar</a>
+      <div class="amt">R$ 24,90<small>/ ano</small></div>
+      <p>Aparelhos elegíveis têm direito a 7 dias grátis.</p>
+      <ul><li>12 meses por aparelho</li><li>7 dias de teste para aparelhos elegíveis</li><li>A assinatura não inclui canais ou listas</li></ul>
+      <a class="btn btn-lime btn-lg" href="https://www.nomaplay.com/" target="_blank" rel="noopener" data-track="cta_price">Ativar ou renovar <i>↗</i></a>
     </div>
   </div>
 </section>
 
-<section class="sec partners" id="parceiros">
-  <div class="wrap two">
-    <div>
-      <span class="eyebrow">Revendas e parceiros</span>
-      <h2 class="split" data-split>Uma experiência que <em>valoriza o seu negócio.</em></h2>
-    </div>
-    <div>
-      <p class="big" data-fade>Revende ativações do Noma Play? Crie seu Painel de Revenda e ofereça 7 dias grátis por dispositivo elegível. Créditos, clientes, validades e renovações em um só lugar.</p>
-      <div class="cta-row" data-fade>
-        <a class="btn" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Quero ser parceiro</a>
-        <a class="btn ghost" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Área do revendedor</a>
-      </div>
-    </div>
+<!-- PARCEIROS -->
+<section class="light partners" id="parceiros">
+  <div class="wrap">
+    <div class="head2"><div><span class="tag"><s></s>Revendas e parceiros</span><h2 class="split big" data-split>Uma experiência que <span class="acc">valoriza o seu negócio.</span></h2></div>
+    <div data-fade><p class="lead">Já revende ativações do Noma Play? Crie seu Painel de Revenda e ofereça 7 dias grátis por dispositivo elegível. Créditos, clientes, validades e renovações em um só lugar.</p><div class="cta-row"><a class="btn btn-dark" href="https://www.nomaplay.com/" target="_blank" rel="noopener" data-track="partner_cta">Quero ser parceiro <i>↗</i></a><a class="btn btn-line" href="https://www.nomaplay.com/" target="_blank" rel="noopener" data-track="partner_panel">Área do revendedor</a></div></div></div>
   </div>
 </section>
 
-<section class="sec faq" id="faq">
+<!-- FAQ -->
+<section class="dark faq" id="faq">
+  <svg class="waves" aria-hidden="true"></svg>
   <div class="wrap narrow">
-    <span class="eyebrow">Perguntas</span>
-    <h2 class="split" data-split>Conheça melhor o <em>Noma Play.</em></h2>
+    <span class="tag lime"><s></s>Perguntas</span>
+    <h2 class="split big" data-split>Perguntas <span class="acc">frequentes.</span></h2>
     <details><summary>O que é o Noma Play?</summary><p>É um aplicativo para assistir à lista que você já usa. Instale no seu aparelho e informe os dados da lista do seu fornecedor.</p></details>
     <details><summary>O aplicativo inclui canais?</summary><p>Não. A assinatura do aplicativo não inclui canais ou listas. Use sua própria lista ou a lista do seu provedor.</p></details>
     <details><summary>Quanto custa?</summary><p>R$ 24,90 ao ano. Aparelhos elegíveis têm direito a 7 dias grátis, que começam quando você salva a primeira lista válida.</p></details>
-    <details><summary>Como vinculo minha TV?</summary><p>Abra o Noma Play na TV e anote o código da tela. Para configurar pelo celular, leia o QR Code de login. Também dá para digitar o provedor, usuário e senha direto no aparelho.</p></details>
+    <details><summary>Como vinculo minha TV?</summary><p>Abra o Noma Play na TV e anote o código da tela. Para configurar pelo celular, leia o QR Code de login. Também dá para digitar provedor, usuário e senha direto no aparelho.</p></details>
     <details><summary>Onde baixo o aplicativo?</summary><p>Procure por NomaPlay na loja da sua TV: Samsung Apps, LG Content Store, Google Play, Amazon Appstore ou Loja de canais da Roku. Há também instalador para Mac.</p></details>
     <details><summary>Crianças podem usar?</summary><p>O uso por crianças e adolescentes deve ter autorização e acompanhamento de um responsável legal. O app conta com controle parental.</p></details>
   </div>
 </section>
 
-<section class="final">
-  <div class="orb o2"></div>
-  <img src="assets/nomaapp-logo.png" alt="Noma App">
-  <h2 class="split" data-split>O futuro é <em>aqui.</em></h2>
-  <a class="btn" href="https://www.nomaplay.com/" target="_blank" rel="noopener">Configurar minha lista</a>
+<!-- FINAL -->
+<section class="light final">
+  <svg class="waves" aria-hidden="true"></svg>
+  <div class="wrap center">
+    <img src="assets/nomaapp-logo.png" alt="Noma App" class="flogo">
+    <h2 class="split huge" data-split>O futuro <span class="acc">é aqui.</span></h2>
+    <a class="btn btn-lime btn-lg" href="https://www.nomaplay.com/" target="_blank" rel="noopener" data-track="cta_final">Configurar minha lista <i>↗</i></a>
+  </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <div><img src="assets/nomaapp-logo.png" alt="Noma App" class="flogo"><p>O futuro é aqui.</p></div>
+  <div class="wrap fin">
+    <div><img src="assets/nomaapp-logo.png" alt="Noma App"><p>O futuro é aqui.</p></div>
     <div class="fl">
       <a href="https://www.nomaplay.com/termos_de_uso.html" target="_blank" rel="noopener">Termos de uso</a>
       <a href="https://www.nomaplay.com/politica-privacidade.html" target="_blank" rel="noopener">Política de privacidade</a>
       <a href="https://www.nomaplay.com/" target="_blank" rel="noopener">Site oficial</a>
+      <a href="#" id="cookieOpen">Preferências de cookies</a>
     </div>
   </div>
   <p class="legal">* Teste de 7 dias para aparelhos elegíveis. A Noma Play é uma plataforma de reprodução de mídia e não fornece, hospeda, transmite, vende ou distribui conteúdo audiovisual. O conteúdo é de responsabilidade do provedor e do usuário. Proposta de design em pré-visualização.</p>
 </footer>
 
-<div class="cookie" id="cookie" hidden>
-  <p>Este site usa apenas armazenamento local essencial para lembrar esta escolha. Veja a <a href="https://www.nomaplay.com/politica-privacidade.html" target="_blank" rel="noopener">política de privacidade</a>.</p>
-  <button class="btn btn-sm" id="cookie-ok">Entendi</button>
+<!-- COOKIES -->
+<div class="cookie" id="cookie" role="dialog" aria-label="Cookies" hidden>
+  <p><b>Cookies.</b> Usamos cookies para o site funcionar e, se você aceitar, para entender de forma agregada como ele é usado. Você pode aceitar, recusar ou personalizar. Saiba mais na <a href="https://www.nomaplay.com/politica-privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
+  <div class="cprefs" id="cprefs" hidden>
+    <label><input type="checkbox" checked disabled> Essenciais <small>Sempre ativos</small></label>
+    <label><input type="checkbox" id="cStats"> Estatísticas <small>Medem visitas e cliques de forma agregada</small></label>
+  </div>
+  <div class="crow"><button class="pill" id="cNo">Recusar</button><button class="pill" id="cCustom">Personalizar</button><button class="pill lime" id="cYes">Aceitar</button></div>
 </div>
+
+<!-- CHATBOT -->
+<button class="chat-fab" id="chatFab" aria-label="Abrir assistente"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.4A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg></button>
+<section class="chat" id="chat" aria-label="Assistente Noma Play" hidden>
+  <header><div><b>Assistente Noma Play</b><small>Responde só com informações do site</small></div><button id="chatX" aria-label="Fechar">×</button></header>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form id="chatForm"><input id="chatIn" autocomplete="off" placeholder="Escreva sua dúvida" aria-label="Sua dúvida"><button class="pill lime" type="submit">Enviar</button></form>
+</section>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script src="app.js"></script>
+<script src="chat.js"></script>
 </body>
 </html>
